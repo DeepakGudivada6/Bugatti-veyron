@@ -1,5 +1,9 @@
 
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #111;
@@ -78,7 +82,9 @@ footer {
     object-fit:contain;
 }
 
-.main1 button {
+.main1 .button {
+    display: inline-block;
+    box-sizing: border-box;
     background-color: #111;
     color: #f5f5f5;
     border: 2px solid #f5f5f5;
@@ -89,6 +95,8 @@ footer {
     width:220px;
     height: auto;
     margin-top:0;
+    text-align: center;
+    text-decoration: none;
 }   
 
 .sub11 {
